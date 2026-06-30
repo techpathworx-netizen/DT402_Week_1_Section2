@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Outreach dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+  <header><h1>London Outreach dashboard</h1></header>
+  <main>
+
+    <section class="card filter">
+      <form method="post" action="/filter">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label for="month">Filter by month</label>
+        <input type="month" id="month" name="month"
+               min="2023-01" max="2026-01"
+               value="{{ selected_month or '' }}">
+        <button type="submit">Apply</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Mean daily temperature, last 90 days</h2>
+      <canvas id="tempChart"
+              aria-label="Mean daily temperature for the last 90 days"
+              role="img"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Cold days per month, 2023 to 2025</h2>
+      <canvas id="coldChart"
+              aria-label="Number of days at or below 2 degrees Celsius per month, 2023 to 2025"
+              role="img"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Rolling 7-day mean temperature</h2>
+      <canvas id="rollingChart"
+              aria-label="Seven-day rolling mean temperature, last 90 days"
+              role="img"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Next 7-day forecast</h2>
+      <canvas id="forecastChart"
+              aria-label="Seven-day forecast maximum temperature for central London"
+              role="img"></canvas>
+    </section>
+
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+  <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

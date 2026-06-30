@@ -1,0 +1,379 @@
+# DT402 Codespaces Notebooks
+
+**Module:** Developing Data Projects  
+**Purpose:** Interactive Jupyter notebooks for hands-on Python learning
+
+---
+
+## Overview
+
+This directory contains all Codespaces notebooks for the DT402 module. Each notebook corresponds to a specific Section within the weekly content, providing interactive exercises, worked examples, and guided practice.
+
+**Why Notebooks?** Jupyter notebooks combine code, outputs, and documentation in a single interactive document, enabling you to learn by doing. You can experiment freely, modify examples, and see immediate results—accelerating comprehension and building confidence.
+
+---
+
+## Structure
+
+Notebooks are organised by week and section:
+
+```
+notebooks/
+├── README.md (this file)
+├── DT402_Week1_Section1.ipynb (Python Foundations)
+├── DT402_Week1_Section2.ipynb (Data Types and Containers)
+├── DT402_Week1_Section3.ipynb (Development Environment)
+├── DT402_Week1_Section4.ipynb (Version Control with Git)
+├── DT402_Week2_Section1.ipynb (Control Structures)
+├── DT402_Week2_Section2.ipynb (Functions and Modules)
+└── ... (additional weeks)
+```
+
+Each notebook file name indicates:
+- **Module code:** DT402
+- **Week number:** Week1, Week2, etc.
+- **Section number:** Section1, Section2, etc.
+
+---
+
+## Getting Started
+
+### Step 1: Access GitHub Codespaces
+
+1. Navigate to your own DT402 GitHub repository.
+2. Click the **Code** button (green button, top right)
+3. Select **Codespaces** tab
+4. Click **Create codespace on main** (or open existing codespace)
+5. Wait for the environment to load (typically 30–60 seconds)
+
+Codespaces automatically configures Python, Jupyter, and all required packages. No manual setup needed.
+
+### Step 2: Open a Notebook
+
+1. In the Codespaces File Explorer (left sidebar), navigate to the `notebooks` folder
+2. Click on the notebook you wish to open (e.g., `DT402_Week1_Section1.ipynb`)
+3. The notebook opens in the main editor pane
+4. If prompted to select a kernel, choose **Python 3.x**
+
+### Step 3: Run Code Cells
+
+**Execute a single cell:**
+- Click inside the cell to select it
+- Press `Shift + Enter` OR click the **Run** button
+- Output appears immediately below the cell
+
+**Run all cells:**
+- Click **Run All** in the notebook toolbar
+- Cells execute sequentially from top to bottom
+
+**Restart kernel:**
+- If something breaks, click **Restart** in the toolbar
+- Re-run cells from the beginning
+
+### Step 4: Edit and Experiment
+
+**Modify code cells:**
+- Click inside any code cell to edit
+- Change values, add lines, or rewrite logic
+- Press `Shift + Enter` to execute your modified code
+
+**Add new cells:**
+- Click the **+ Code** button in the toolbar to insert a code cell
+- Click the **+ Markdown** button for documentation cells
+
+**Don't fear errors:** Experimentation is encouraged. If code fails, read the error message, adjust, and re-run. This is how learning happens.
+
+---
+
+## Notebook Structure
+
+Each notebook follows a consistent format:
+
+### 1. Introduction
+- **Learning objectives** for the Section
+- **Time estimate** (typically 20–30 minutes)
+- **Context** linking to workplace application
+
+### 2. Concept Explanation
+- **Theory** presented concisely (≤5 sentences per paragraph)
+- **Examples** with clear input → process → output relationships
+- **Workplace relevance** demonstrating practical value
+
+### 3. Worked Example
+- **Step-by-step demonstration** of a complete task
+- **Inline commentary** explaining each line of code
+- **Expected output** shown for verification
+
+### 4. Guided Practice
+- **Modified task** requiring small adjustments to the worked example
+- **Scaffolding** provides hints without giving away the solution
+- **Self-assessment** criteria to check your work
+
+### 5. Independent Task
+- **Learner-led construction** applying concepts to a new scenario
+- **Minimal guidance** encourages problem-solving
+- **Portfolio-quality output** suitable for Module Challenge submission
+
+### 6. Reflection
+- **Workplace application questions** linking theory to practice
+- **Professional development prompts** for logbook entries
+- **Next steps** preparing for subsequent Sections
+
+---
+
+## Using Notebooks Effectively
+
+### Best Practices
+
+**Run cells sequentially:**
+Notebooks are designed to be executed from top to bottom. Running cells out of order can cause errors if later cells depend on variables defined earlier.
+
+**Save frequently:**
+Codespaces autosaves, but manually save (`Ctrl + S` or `Cmd + S`) after significant changes to ensure nothing is lost.
+
+**Comment your modifications:**
+When experimenting, add comments (`#`) explaining your changes. This supports portfolio documentation and reflective practice.
+
+**Restart kernel if stuck:**
+If outputs seem incorrect or cells refuse to run, restart the kernel and re-run all cells from the beginning. This clears variables and resets the environment.
+
+**Commit completed notebooks:**
+After finishing a notebook, commit it to your GitHub repository with a clear message (e.g., "Complete Week 1 Section 2 notebook"). This builds your portfolio and demonstrates progress.
+
+### Common Keyboard Shortcuts
+
+| Action | Windows/Linux | Mac |
+|--------|---------------|-----|
+| Run cell | `Shift + Enter` | `Shift + Return` |
+| Save notebook | `Ctrl + S` | `Cmd + S` |
+| Add cell below | `B` (in command mode) | `B` (in command mode) |
+| Add cell above | `A` (in command mode) | `A` (in command mode) |
+| Delete cell | `D + D` (press twice) | `D + D` (press twice) |
+| Edit cell | `Enter` | `Return` |
+| Exit edit mode | `Esc` | `Esc` |
+
+**Command mode vs. Edit mode:**
+- **Command mode:** Cell border is blue; navigate and manipulate cells with keyboard shortcuts
+- **Edit mode:** Cell border is green; type code or text within the cell
+
+Press `Esc` to enter command mode; press `Enter` to enter edit mode.
+
+---
+
+## Troubleshooting
+
+### Notebook won't open
+- **Solution:** Refresh the browser, clear cache, or try incognito/private mode
+- **Alternative:** Download the `.ipynb` file and open it in VS Code or JupyterLab on your local machine
+
+### Code cell produces an error
+- **Read the error message:** The last line typically explains the problem
+- **Check syntax:** Ensure proper indentation, quotation marks, and parentheses
+- **Verify dependencies:** Restart the kernel if packages seem missing
+- **Consult documentation:** Search the error message online or refer to Python docs
+
+### Kernel crashes or freezes
+- **Restart kernel:** Click **Restart** in the toolbar
+- **Reopen Codespace:** Close and reopen the Codespace environment
+- **Report persistent issues:** Contact your PDE or post in the module forum
+
+### Outputs don't match expected results
+- **Re-run all cells:** Click **Run All** to ensure correct execution order
+- **Check variable values:** Add `print()` statements to inspect intermediate values
+- **Compare with worked example:** Verify your code matches the provided example
+
+---
+
+## Accessibility
+
+### Screen Readers
+Jupyter notebooks support screen reader navigation. Use arrow keys to move between cells and read content aloud.
+
+### Keyboard-Only Navigation
+All notebook functions are accessible via keyboard shortcuts. Refer to the shortcuts table above.
+
+### Visual Accommodations
+- **Zoom:** Use browser zoom (`Ctrl +` / `Ctrl -`) to adjust text size
+- **Theme:** Codespaces supports dark and light themes; adjust in Settings > Appearance
+- **Contrast:** High-contrast themes available in VS Code settings
+
+### Alternative Formats
+If notebook format is inaccessible, contact your PDE for alternative materials (e.g., plain Python scripts with detailed comments).
+
+---
+
+## Module Challenge Integration
+
+### Part A: Software Development Portfolio (70%)
+
+**How notebooks contribute:**
+- Completed notebooks demonstrate technical competency
+- Code within notebooks forms the basis for portfolio submissions
+- Git commit history of notebooks shows progressive development
+
+**Portfolio evidence:**
+- All notebooks must be committed to your GitHub repository
+- Include clear commit messages for each notebook
+- README.md should reference notebooks as evidence of learning
+
+### Part B: Software Development Techniques Report (30%)
+
+**How notebooks inform reflection:**
+- Notebooks document your development process
+- Comments and modifications show critical thinking
+- Challenges encountered (and resolved) provide material for reflective analysis
+
+**Report preparation:**
+- Use notebook experiences as examples in Part B
+- Reference specific exercises when discussing techniques
+- Screenshots of notebook outputs can illustrate technical points
+
+---
+
+## External Resources
+
+### Jupyter Documentation
+- **Official Guide:** https://jupyter-notebook.readthedocs.io/
+- **Tips and Tricks:** https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/
+
+### Python Learning
+- **Python.org Tutorial:** https://docs.python.org/3/tutorial/
+- **W3Schools Python:** https://www.w3schools.com/python/
+- **Real Python:** https://realpython.com/
+
+### GitHub Codespaces
+- **Getting Started:** https://docs.github.com/en/codespaces/getting-started
+- **Personalising:** https://docs.github.com/en/codespaces/customizing-your-codespace
+
+---
+
+## Support
+
+### Technical Support
+- **Codespaces Issues:** Report via GitHub Support or Codespaces feedback button
+- **Notebook Errors:** Post in module forum with error message and code snippet
+- **Access Problems:** Contact your Corndel coach
+
+### Learning Support
+- **Coach:** Schedule 1:1 session for guidance
+- **Peer Learning:** Collaborate with cohort members on challenging exercises
+
+---
+
+## Weekly Notebook Releases
+
+Notebooks are released progressively to align with module pacing:
+
+| Week | Release Date | Topics |
+|------|--------------|--------|
+| 1 | Start of module | Python foundations, data types, environment, Git |
+| 2 | End of Week 1 | Control structures, functions, software lifecycle |
+| 3 | End of Week 2 | OOP, data analysis, security basics |
+| 4 | End of Week 3 | Vulnerabilities, debugging, secure coding |
+| 5 | End of Week 4 | Flask web app (Part 1) |
+| 6 | End of Week 5 | Flask web app (Part 2) |
+| 7 | End of Week 6 | Testing, deployment, maintenance |
+
+**Early access:** If you wish to work ahead, request early access to subsequent notebooks from your PDE.
+
+---
+
+## Inclusive Design
+
+### Diverse Examples
+Notebooks use inclusive names, scenarios, and contexts:
+- Names reflect global diversity (e.g., Amira Patel, Kwame Mensah, Siobhan O'Reilly)
+- Workplace examples span industries and roles
+- Scenarios avoid stereotypes and assumptions
+
+### Accessibility Features
+- **Alt text:** Images and diagrams include descriptive text
+- **Plain language:** Technical concepts explained without unnecessary jargon
+- **Multiple formats:** Theory, examples, and practice accommodate diverse learning styles
+
+### Feedback Welcome
+If you encounter accessibility barriers or have suggestions for improvement, contact your PDE or submit feedback via the module forum.
+
+---
+
+## Quality Assurance
+
+### Notebook Testing
+All notebooks undergo rigorous testing before release:
+- **Code validation:** Every cell executes without errors
+- **Output verification:** Results match expected outcomes
+- **Cognitive load assessment:** Content complexity aligns with week progression
+- **Accessibility review:** WCAG 2.2 compliance for visual and navigational elements
+
+### Continuous Improvement
+Notebooks are updated based on:
+- **Learner feedback:** Post-exercise surveys and forum discussions
+- **Error reports:** Submitted via GitHub issues or module forum
+- **Pedagogical research:** Evidence-based learning design enhancements
+
+**Version tracking:** Each notebook includes a version number and last-updated date in the header.
+
+---
+
+## Notebook Conventions
+
+### Code Style
+All code follows **PEP 8** Python style guidelines:
+- 4 spaces for indentation (no tabs)
+- Lowercase variable names with underscores (e.g., `customer_name`)
+- Clear, descriptive names (avoid abbreviations unless universally understood)
+- Comments explain "why" not "what" (code should be self-documenting)
+
+### Cell Organisation
+- **One concept per cell:** Each cell demonstrates a single idea or operation
+- **Sequential dependencies:** Later cells may rely on earlier ones; run top-to-bottom
+- **Markdown separators:** Text cells provide context between code sections
+
+### Naming Patterns
+- **Variables:** `lowercase_with_underscores`
+- **Functions:** `lowercase_with_underscores()`
+- **Constants:** `UPPERCASE_WITH_UNDERSCORES`
+- **Classes (Week 3+):** `CapWords`
+
+---
+
+## Contributing to Notebooks
+
+### Reporting Issues
+If you find errors or unclear explanations:
+1. Note the notebook name and cell number
+2. Describe the issue clearly
+3. Post in the module forum or email your PDE
+4. Include screenshots if relevant
+
+### Suggesting Improvements
+Learner feedback drives continuous improvement:
+- Propose additional examples relevant to your industry
+- Suggest alternative explanations for challenging concepts
+- Share workplace applications that could be included
+
+**Recognition:** Contributors to notebook improvements will be acknowledged in future versions.
+
+---
+
+## Summary
+
+Codespaces notebooks provide an interactive, accessible, and professionally relevant learning environment for DT402. By working through these notebooks, you will:
+
+- Build practical Python skills applicable to workplace data projects
+- Develop a portfolio of coded solutions demonstrating technical competency
+- Gain experience with industry-standard development tools (Codespaces, Jupyter, Git)
+- Prepare thoroughly for Module Challenge submissions
+
+**Ready to begin?** Open `DT402_Week1_Section1.ipynb` and start your Python development journey!
+
+---
+
+**Document Version:** 1.0  
+**Last Updated:** May 2026  
+**Framework:** DT402 Continuous Improvement v4.24  
+**Questions?** Contact your coach or post in the module forum.
+
+---
+
+**End of Notebooks README**

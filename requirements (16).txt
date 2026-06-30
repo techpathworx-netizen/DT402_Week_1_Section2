@@ -1,0 +1,13 @@
+# Dependabot configuration, develop in Week 7 Section 3.
+#
+# TODO Week 7 Section 3:
+#   Replace this comment with the Dependabot configuration from the
+#   Week 7 Section 3 tutorial. The configuration should:
+#     - Use version: 2.
+#     - Watch the "pip" ecosystem at the repository root.
+#     - Run on a weekly schedule.
+#     - Also watch the "github-actions" ecosystem so workflow files
+#       stay current.
+#
+#   Once pushed to GitHub, Dependabot will start opening pull requests
+#   for any dependency with a known vulnerability or a stale pin.

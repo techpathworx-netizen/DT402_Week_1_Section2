@@ -1,0 +1,71 @@
+/* London Outreach dashboard, completed styling. */
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 960px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  color: #222;
+  background: #fafafa;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin: 0 0 1rem 0;
+  color: #1a3a52;
+}
+
+.card {
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #fff;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem 0;
+  color: #1a3a52;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Filter form (Week 6 Section 3) */
+.filter form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter label {
+  font-weight: 600;
+}
+
+.filter input[type="month"] {
+  padding: 0.4rem;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.filter button {
+  padding: 0.4rem 1rem;
+  background: #1a3a52;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Accessibility: visible focus outline (WCAG 2.2 AA) */
+.filter button:focus,
+.filter input:focus {
+  outline: 3px solid #fdb515;
+  outline-offset: 2px;
+}
